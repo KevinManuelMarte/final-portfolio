@@ -1,6 +1,9 @@
 ---
 import Layout from '../layouts/LayoutPage.astro';
+import Image from 'astro/components/Image.astro';
 import Card from '../components/Card.astro';
+import DiscordLogo from "../Images/Discord_SinFiltro.webp";
+import WebLogo from "../Images/web_logo.png";
 import '../../public/styles/main.scss'
 ---
 
@@ -11,58 +14,116 @@ import '../../public/styles/main.scss'
 				<h2 class="container_title">Quien soy</h2>
 				<p class="container_paragraph">Soy Kevin Marte, soy un programador con conocimientos de desarrollo de bots de Discord con alrededor de un año de experiencia como freelancer.</p>
 			</div>
-			<div>
-				<h2 class="container_title">Soy</h2>
-				<p class="container_paragraph">Soy Kevin Marte, soy un programador con conocimientos de desarrollo de bots de Discord con alrededor de un año de experiencia como freelancer.</p>
-			</div>
+			<br>
+			<p class="container_paragraph_small">
+				Haz clic en los iconos abajo de este texto para ver mis anteriores trabajos
+			</p>
 		</section>
 
-		<section id="Trabajos">
-			<div>
-				<video src="/src/proof.mp4" muted autoplay controls></video>
-			</div>
-			<div>
-				<h2 class="container_title">Master Resell - Bot</h2>
-				<p class="container_paragraph">
-					Un bot cuyo objetivo es buscar informacion de productos en tiendas online y mandar dicha informacion a ciertas areas que el cliente desee.
-				</p>
-			</div>
+
+		<section id="WorkImagesButtons">
+			<Image src={DiscordLogo} alt="Logo de Discord" id="DiscordLogoButton" class="Image_Button"></Image>
+			<Image src={WebLogo} alt="Logo de Discord" id="WebLogoButton" class="Image_Button"></Image>
+			<!-- <img src="D"> -->
 		</section>
 
-		<section>
-			<div>
-				<h2 class="container_title">Excel prices bot</h2>
-				<p class="container_paragraph">
-					Es un bot que busca informacion del precio comun de los celulares Iphone en reventa para luego sacar un promedio y ponerlo en una tabla de excel.	
-				</p>
-			</div>
-			<div>
-				<video src="/src/ExcelPrices.mp4" autoplay muted controls></video>
-			</div>
-		</section>
+		
+		
+		<div id="WorkSection_Web" class="WorkSection">
+	
+			<section class="WorkExample">
+				<div class="WorkExample_Video">
+					<video src="/src/trabajo.mp4" autoplay muted controls></video>
+				</div>
+				<div>
+					<h2 class="container_title">Generador de documentos</h2>
+					<p class="container_paragraph">
+						Un sistema para un sitio web que toma archivos PDF para luego aplicarles cierta plantilla de documentos mexicanos, con mas de 10 a elegir.
+					</p>
+				</div>
+			</section>
+		</div>
 
-		<section>
-			<div>
-				<video src="/src/trabajo.mp4" autoplay muted controls></video>
-			</div>
-			<div>
-				<h2 class="container_title">Generador de documentos</h2>
-				<p class="container_paragraph">
-					Un sistema para un sitio web que toma archivos PDF para luego aplicarles cierta plantilla de documentos mexicanos, con mas de 10 a elegir.
-				</p>
-			</div>
-		</section>
+		<div id="WorkSection_Discord" class="WorkSection">
+			
+			<section id="Trabajos" class="WorkExample">
+				<div class="WorkExample_Video">
+					<video src="/src/proof.mp4" muted autoplay controls></video>
+				</div>
+				<div>
+					<h2 class="container_title">Master Resell - Bot</h2>
+					<p class="container_paragraph">
+						Un bot cuyo objetivo es buscar informacion de productos en tiendas online y mandar dicha informacion a ciertas areas que el cliente desee.
+					</p>
+				</div>
+			</section>
+			<section class="WorkExample">
+				<div>
+					<h2 class="container_title">Excel prices bot</h2>
+					<p class="container_paragraph">
+						Es un bot que busca informacion del precio comun de los celulares Iphone en reventa para luego sacar un promedio y ponerlo en una tabla de excel.	
+					</p>
+				</div>
+				<div class="WorkExample_Video">
+					<video src="/src/ExcelPrices.mp4" autoplay muted controls></video>
+				</div>
+			</section>
+	
+		</div>
 	</main>
 </Layout>
 
 <script>
-	const DownloadContainer: HTMLDivElement = document.getElementById('download_container') as HTMLDivElement
 
+	const DiscordLogoButton: HTMLElement | null = document.getElementById("DiscordLogoButton")
+	const WebLogoButton: HTMLElement | null = document.getElementById("WebLogoButton")
 
-	window.addEventListener('DOMContentLoaded', () => {
-		DownloadContainer.classList.add('download_active')
-	})
+	const DiscordWorkSection: HTMLElement | null = document.getElementById("WorkSection_Discord")
+	const WebWorkSection: HTMLElement | null = document.getElementById("WorkSection_Web")
 
+	const AllImageButtons: HTMLElement | null = document.getElementById("WorkImagesButtons")
+	const AllWorkSections: HTMLElement | null = document.getElementById("AllWorkSections")
+	
+
+	if (AllImageButtons != null && DiscordLogoButton != null && DiscordWorkSection != null) {
+		const ImageButtons = Array.from(AllImageButtons?.children)
+
+		//Cada vez que se haga clic en un boton, se removera la clase que hace que los demas esten marcados como "estilos"
+		//y se dara ese estilo al que acaba de ser clickeado
+		ImageButtons.forEach((element: Element, index: number) => {
+
+			element.addEventListener("click", ()=> {
+				//Lo guardamos aqui para saber si debemos dejar el boton como activo o inactivo
+				const HasActiveClass: boolean = element.classList.contains("Button_Active")
+
+				ImageButtons.forEach((element) => {
+					element.classList.remove("Button_Active")
+				})
+				
+
+				if (HasActiveClass == false) {
+					element.classList.add("Button_Active")
+				}else {
+					element.classList.remove("Button_Active")
+				}
+				
+				
+				//element.classList.toggle("Button_Active")
+				
+			})
+		})
+
+		ImageButtons.forEach
+		DiscordLogoButton.addEventListener("click", () =>{
+			WebWorkSection?.classList.remove("Visible_Section")
+			DiscordWorkSection.classList.toggle("Visible_Section")
+		})
+
+		WebLogoButton?.addEventListener("click", ()=> {
+			DiscordWorkSection.classList.remove("Visible_Section")
+			WebWorkSection?.classList.toggle("Visible_Section")
+		})
+	}
 </script>
 
 

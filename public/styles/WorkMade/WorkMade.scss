@@ -2,16 +2,18 @@
     display: flex;
     flex-direction: column;
     min-height: 100vh;
-    background-color: rgb(226, 226, 226);
+    background-color: rgb(37, 37, 37);
     background-size: 160px 160px;
 
     padding: 2vmin;
 }
 
-#MainPage section {
-    display: grid;
+#MainPage #FirstSection {
+    display: flex;
     place-content: center;
     align-items: center;
+    flex-direction: column;
+    text-align: center;
     gap: 2vmin;
     padding: 5vmin;
     min-height: 0vh;
@@ -20,6 +22,67 @@
     min-width: 100%;
 }
 
+#MainPage .WorkSection {
+    transition: 1s all ease;
+    display: flex;
+    flex-direction: column;
+    place-content: center;
+    align-items: start;
+    max-height: 0;
+    // gap: 2vmin;
+    // padding: 5vmin;
+    grid-template-columns: 50% 50%;
+    min-width: 100%;
+    min-width: 100%;
+    overflow: hidden;
+}
+
+.WorkExample {
+    display: grid;
+    grid-template-columns: 50% 50%;
+    margin-top: 5vmin;
+    margin-bottom: 5vmin;
+    padding-right: 5vmin;
+    padding-left: 5vmin;
+}
+
+.WorkExample  .WorkExample_Video {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#WorkImagesButtons{
+    display: flex  !important;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 5vmin;
+    gap: 3vmin;
+}
+
+.Image_Button{
+    transition: 0.5s all ease;
+    width: 15vmin;
+    height: 13vmin;
+    filter: grayscale(90%) drop-shadow(0 0 0rem rgb(0, 0, 0));
+}
+
+.Image_Button:hover{
+    cursor: pointer;
+    transition: 0.5s all ease;
+    width: 15vmin;
+    height: 13vmin;
+    filter: grayscale(10%);
+}
+
+.Image_Button_Clicked {
+    filter: grayscale(10%);
+}
+.Button_Active{
+    transition: 0.1s all ease !important;
+    // width: 25vmin  !important;
+    // height: 20vmin !important;
+    filter: grayscale(20%) drop-shadow(0 0  0.1vmin rgb(0, 0, 0)) ; 
+}
 @media screen and (max-width: 600px) {
     #MainPage section {
         display: flex;
@@ -29,13 +92,25 @@
 }
 
 #MainPage #FirstSection {
-    border-bottom: 1vmin solid black;
+
+    padding: 20vmin;
+    padding-top: 10mvin;
+    padding-bottom: 10vmin;
 }
 
 #MainPage section video {
     display: flex;
+    align-self: center;
+    place-content: center;
     outline: 0.5vmin black solid;
 
-    width: 90%;
+    width: 70%;
     align-self: center;
+}
+
+.Visible_Section {
+    transition: 1s all ease;
+    display: flex !important;
+    transition: 0.5s all ease;
+    max-height: 150vh !important;
 }

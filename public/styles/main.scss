@@ -13,18 +13,22 @@
     box-sizing: border-box;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
 body{
     min-height: 100vh;
 }
 
 .Header {
     display: flex;
-    background-color: rgb(226, 226, 226);
+    background-color: rgb(37, 37, 37);
     justify-content: space-between;
     align-items: center;
     padding: 1vmin;
     border-bottom: 1vmin solid black;
-
+color: whitesmoke;
     border-bottom: 0.5vmin solid black;
     font-size: 4vmin;
     font-family: variables.$titleFont;
@@ -33,7 +37,8 @@ body{
 
 .Footer {
     padding: 1vmin;
-    background-color: rgb(226, 226, 226);
+    color: whitesmoke;
+    background-color: rgb(37, 37, 37);
     border-top: 0.5vmin solid black;
 }
 
@@ -47,6 +52,7 @@ body{
     text-decoration: none;
     text-align: center;
     transition: 0.1s all linear;
+    color: black;
     border: 0.2vmin solid black ;
     border-bottom-width: 0.6vmin;
     border-right-width: 0.4vmin;
@@ -59,8 +65,10 @@ body{
 }
 
 .container_button:link {
-    color: black;
+    color: whitesmoke;
 }
+
+
 
 .container_button:visited {
     color: black !important;
@@ -92,6 +100,7 @@ body{
 
 
 .container_title{
+    color: whitesmoke;
     // border-bottom: 1vmin solid black;
     font-size: 7vmin;
     font-family: variables.$titleFont;
@@ -101,9 +110,18 @@ body{
 
 
 .container_paragraph{
+    color: whitesmoke;
     font-size: 5vmin;
     font-family: variables.$titleFont;
     font-weight: 300;
     margin-bottom: 0;
 }
 
+
+.container_paragraph_small{
+    color: whitesmoke;
+    font-size: 3vmin;
+    font-family: variables.$titleFont;
+    font-weight: 200;
+    margin-bottom: 0;
+}
