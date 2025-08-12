@@ -30,7 +30,7 @@ body{
     border-bottom: 1vmin solid black;
 color: whitesmoke;
     border-bottom: 0.5vmin solid black;
-    font-size: 4vmin;
+    font-size: 2vmin;
     font-family: variables.$titleFont;
     font-weight: variables.$titleWeight;
 }
@@ -68,6 +68,17 @@ color: whitesmoke;
     color: whitesmoke;
 }
 
+.container-link {
+    transition: 0.1s all linear;
+    color: grey;
+}
+
+.container-link:hover {
+    transition: 0.1s all linear;
+    opacity: 80%;
+    color: grey;
+}
+
 
 
 .container_button:visited {
@@ -102,7 +113,7 @@ color: whitesmoke;
 .container_title{
     color: whitesmoke;
     // border-bottom: 1vmin solid black;
-    font-size: 7vmin;
+    font-size: 4vmin;
     font-family: variables.$titleFont;
     font-weight: variables.$titleWeight;
     margin-bottom: 0;
@@ -111,17 +122,66 @@ color: whitesmoke;
 
 .container_paragraph{
     color: whitesmoke;
+    font-size: 3vmin;
+    font-family: variables.$titleFont;
+    font-weight: 300;
+    margin-bottom: 0;
+}
+
+.container_subtitle_small{
+    color: whitesmoke;
+    // border-bottom: 1vmin solid black;
+    font-size: 3vmin;
+    font-family: variables.$titleFont;
+    font-weight: 400;
+    margin-bottom: 0;
+}
+
+.text-center{
+    text-align: center;
+}
+
+.container_paragraph_small{
+    color: whitesmoke;
+    font-size: 2vmin;
+    font-family: variables.$titleFont;
+    font-weight: 200;
+    margin-bottom: 0;
+}
+
+.container_title_important{
+    color: whitesmoke;
+    // border-bottom: 1vmin solid black;
+    font-size: 7vmin;
+    font-family: variables.$titleFont;
+    font-weight: variables.$titleWeight;
+    margin-bottom: 0;
+}
+
+
+.container_paragraph_important{
+    color: whitesmoke;
     font-size: 5vmin;
     font-family: variables.$titleFont;
     font-weight: 300;
     margin-bottom: 0;
 }
 
-
-.container_paragraph_small{
+.container_subtitle_small_important{
     color: whitesmoke;
-    font-size: 3vmin;
+    // border-bottom: 1vmin solid black;
+    font-size: 4vmin;
+    font-family: variables.$titleFont;
+    font-weight: 400;
+    margin-bottom: 0;
+}
+
+
+.container_paragraph_small_important{
+    color: whitesmoke;
+    font-size: 4vmin;
     font-family: variables.$titleFont;
     font-weight: 200;
     margin-bottom: 0;
 }
+

@@ -5,6 +5,7 @@ import Card from '../components/Card.astro';
 import DiscordLogo from "../Images/Discord_SinFiltro.webp";
 import WebLogo from "../Images/web_logo.png";
 import RobloxLogo from "../Images/roblox-logo.png";
+import reviews from "../DB/database.json"
 
 import '../../public/styles/main.scss'
 ---
@@ -13,11 +14,17 @@ import '../../public/styles/main.scss'
 	<main id="MainPage">
 		<section id="FirstSection">
 			<div>
-				<h2 class="container_title">Who am i?</h2>
-				<p class="container_paragraph">I am Kevin Marte, a developer with over one year of experience developing Discord bots, with some experience in making websites and Roblox games.</p>
+				<h2 class="container_title_important centered">WHO AM I</h2>
+				<p class="container_paragraph_important">I am Kevin Marte, a developer with over one year of experience developing Discord bots, with some experience in making websites and Roblox games. This portfolio was made by me.</p>
 			</div>
+
 			<br>
-			<p class="container_paragraph_small">
+			<p class="container_paragraph_important">
+				Join my Discord server to see clients reviews and more examples of my work: <a class="container-link" href="https://discord.gg/XeqCeznj9Z" target="_blank">Kevin's Services</a>
+			</p>
+
+			<br>
+			<p class="container_paragraph_small_important">
 				Click on the buttons below to see my work
 			</p>
 		</section>
@@ -36,42 +43,117 @@ import '../../public/styles/main.scss'
 	
 			<section class="WorkExample">
 				<div class="WorkExample_Video">
-					<video src="/videos/trabajo.mp4" autoplay muted controls></video>
+					<video src="/videos/trabajo.mp4" muted controls></video>
 				</div>
 				<div>
 					<h2 class="container_title">Documents generator</h2>
 					<p class="container_paragraph">
-						A website that let you upload a PDF to let the web apply a background template behind it.
+						A website that let you upload a PDF to let the web apply a background template behind it. Has a very simple design and has no other purpose aside from what was mentioned. 
+
+						Made with vanilla HTML, CSS and Javascript.
+
+						<br> <br>
+
+						Link to the webiste: not available
 					</p>
 				</div>
 			</section>
 		</div>
 
 		<div id="WorkSection_Discord" class="WorkSection">
-			
+
+				<h1 class="container_paragraph text-center">All bots are made with Discord.JS and Typescript</h1>
 			<section id="Trabajos" class="WorkExample">
 				<div class="WorkExample_Video">
-					<video src="/videos/proof.mp4" muted autoplay controls></video>
+					<video src="/videos/proof.mp4" muted controls></video>
 				</div>
 				<div>
-					<h2 class="container_title">Master Resell - Bot</h2>
+					<h2 class="container_title">Master Resell Bot</h2>
 					<p class="container_paragraph">
-						Bot that finds information about different products in the web and then send the collected data in a Discord server channels.
+						Bot that finds information about different products and then send the collected data in a Discord server channels.
 					</p>
+
+					<br>
+					<p class="container_paragraph">
+						The bot is currently inactive, but you can see how it used to work by joining the Discord server
+
+						<br> <br>
+
+						Link to the Discord server: <a href="https://discord.gg/EQ9UveMS73" target="_blank" class="container-link"> Master Resell</a> <br>
+						Link to the Github page: <a href="https://github.com/KevinManuelMarte/MasterResell" target="_blank" class="container-link"> Master Resell Github</a>
+					</p>
+
 				</div>
+
+
 			</section>
 			<section class="WorkExample">
+				
 				<div>
-					<h2 class="container_title">Excel prices bot</h2>
+					<h2 class="container_title">Iphone prices bot</h2>
 					<p class="container_paragraph">
 						Collects data about iphones prices online through web scraping and then puts the info in an excel file.	
 					</p>
+
+					<br>
+					<p class="container_paragraph">
+						The bot is also currently inactive, but you can see how it used to work by joining the Discord server. Same server as Masterl Resell
+
+						<br> <br>
+
+						Link to the Discord server: <a href="https://discord.gg/EQ9UveMS73" target="_blank" class="container-link"> Iphone Prices</a> <br>
+						Link to the Github page: <a href="https://github.com/KevinManuelMarte/IphonePricesBot" target="_blank" class="container-link"> Iphone Prices Github</a>
+					</p>
 				</div>
 				<div class="WorkExample_Video">
-					<video src="/videos/ExcelPrices.mp4" autoplay muted controls></video>
+					<video src="/videos/ExcelPrices.mp4" muted controls></video>
 				</div>
 			</section>
 	
+			<section id="Trabajos" class="WorkExample">
+				<div class="WorkExample_Video">
+					<video src="/videos/spetsnaz.mp4" muted controls></video>
+				</div>
+				<div>
+					<h2 class="container_title">Spetsnaz Clan Bot</h2>
+					<p class="container_paragraph">
+						Bot for a roleplay faction. It gives the users an exam that is sent to the clan administrators, that accept or reject the user based on the answers.
+					</p> 
+
+					<br>
+					<p class="container_paragraph">
+						Not active. No links to show how it worked in Discord servers, but you can see it in the video.
+
+						<br> <br>
+
+						Link to the Discord server: not available <br>
+						Link to the Github page: not available
+					</p>
+				</div>
+			</section>
+
+			<section id="Trabajos" class="WorkExample">
+				<div>
+					<h2 class="container_title">GMAqua Bot</h2>
+					<p class="container_paragraph">
+						Bot that gets information from Battlemetrics about users and servers of the game "Ark".
+					</p> 
+
+					<br>
+					<p class="container_paragraph">
+						Not active. No links to show how it worked in Discord servers, but you can see it in the video and in the Github link you can see the code.
+
+						<br> <br>
+
+						Link to the Discord server: not available <br>
+						Link to the Github page: <a href="https://github.com/KevinManuelMarte/GMAqua" target="_blank" class="container-link"> GMAqua Github</a>
+					</p>
+				</div>
+
+							<div class="WorkExample_Video">
+					<video src="/videos/GMAqua.mkv" muted controls></video>
+				</div>
+			</section>
 		</div>
 
 		
@@ -79,17 +161,137 @@ import '../../public/styles/main.scss'
 			
 			<section id="Trabajos" class="WorkExample">
 				<div class="WorkExample_Video">
-					<video src="/videos/roblox-game.mp4" muted autoplay controls></video>
+					<video src="/videos/roblox-game.mp4" muted controls></video>
 				</div>
 				<div>
-					<h2 class="container_title">Conquest 2 </h2>
+					<h2 class="container_title">Conquest: Napoleonic Wars </h2>
 					<p class="container_paragraph">
 						A RTS game made for Roblox based on the napoleonic wars, with a maximum capacity of 50 players per match.
 					</p>
+					<br>
+					<p class="container_paragraph">
+						My role in the project was being the main programmer of a team of 5+ people.
+
+						<br> <br>
+
+						Link to the game: <a href="https://www.roblox.com/games/12262664670/Conquest-Napoleonic-Wars" target="_blank" class="container-link"> Conquest: Napoleonic Wars</a>
+
+						<br>
+						Link to the Discord server: <a href="https://discord.gg/kyJ3cdswQd" target="_blank" class="container-link"> Game discord</a>
+					</p>
+
+					
 				</div>
 			</section>
 	
 		</div>
+
+		<h1 class="container_title centered">CLIENT REVIEWS</h1>
+		<div id="Reviews">
+			<span class="SubReview">
+				<h2 class="container_subtitle_small">BuMa</h2>
+				<p class="container_paragraph_small text-center">"A great service for a very good price! Kevin works very well, keeps you updated, and is able to meet your needs 100%. A very professional person."</p>
+
+				<br>
+
+				<p class="container_paragraph_small container-link">BuMa Discord server: <a href="https://discord.gg/AfNBpVc3Jz" target="_blank" class="container-link"> BuMa Workshop</a></p>
+				<p class="container_paragraph_small container-link">BuMa McModel profile: <a href="https://mcmodels.net/vendors/139/buma-workshop" target="_blank" class="container-link"> BuMa Workshop McModel profile</a></p>
+
+				<br>
+				<p class="container_paragraph_small">⭐⭐⭐⭐⭐ </p>
+			</span>
+
+
+
+			<span class="SubReview">
+				<h2 class="container_subtitle_small">ByGamer</h2>
+				<p class="container_paragraph_small">"Everything perfect, a perfect bot and very good client attention"</p>
+
+				<br>
+				<p class="container_paragraph_small">⭐⭐⭐⭐⭐ </p>
+			</span>
+
+			<span class="SubReview">
+				<h2 class="container_subtitle_small">DIN</h2>
+				<p class="container_paragraph_small">"Kevin is an amazing programmer! His work on my website exceeded my expectations. Very reliable and talented. "</p>
+
+				<br>
+
+				<p class="container_paragraph_small container-link">DIN website: <a href="https://davidsanchez.shop/index.html" target="_blank" class="container-link"> DIN portfolio</a></p>
+				
+				<br>
+				<p class="container_paragraph_small">⭐⭐⭐⭐⭐ </p>
+
+			</span>
+			
+			<span class="SubReview">
+				<h2 class="container_subtitle_small">Antonio Koda</h2>
+				<p class="container_paragraph_small text-center">"Kevin is a great programmer; I would work with him again and recommend him 100%. We worked on a Discord bot, and the surprising thing is that other programmers had already tried but couldn’t get it to work properly — Kevin did. He also works fast, keeps you updated, and if anything comes up, you can set up a call with him and discuss it. Very well done, Kevin, thank you."</p>
+
+				<br>
+				<p class="container_paragraph_small">⭐⭐⭐⭐⭐</p>
+			</span>
+			
+			<span class="SubReview">
+				<h2 class="container_subtitle_small">WildCard_01</h2>
+				<p class="container_paragraph_small">"The service is good, the treatment is friendly, I recommend hiring Kevin's services."</p>
+
+				<br>
+				<p class="container_paragraph_small">⭐⭐⭐⭐⭐ </p>
+			</span>
+			{
+				reviews.users.map(({name, description, rating}) =>  (
+				<span class="SubReview">
+						<h2 class="container_subtitle_small">{name}</h2>	
+					<p class="container_paragraph_small">{description}</p>
+					<p class="container_paragraph_small">{rating}/5</p>
+				</span>
+				)
+				)
+			
+			}
+		
+	
+	</div>
+
+				<section id="FirstSection">
+			<div>
+				<h2 class="container_title  centered">About me</h2>
+				<p class="container_paragraph">Github profile: <a href="https://github.com/KevinManuelMarte" target="_blank" class="container-link"> Kevin Marte</a></p>
+				<p class="container_paragraph">Name: Kevin Marte</p>
+				<p class="container_paragraph">Discord username: kevin__developer</p>
+				<p class="container_paragraph">Roblox username: WoloPoints</p>
+				<p class="container_paragraph">Gmail: kevinprogramadortecnico@gmail.com</p>
+				<p class="container_paragraph">Living in: Dominican Republic.</p>
+				<p class="container_paragraph">Age: 17 years old.</p>
+
+				<br>
+				<p class="container_paragraph">Programming knowledge</p>
+				<p class="container_paragraph">Programming languages: Javascript, Lua, a bit of C#</p>
+				<p class="container_paragraph">Frameworks and libraries: 
+					<a href="https://astro.build/" target="_blank" class="container-link"> Astro</a>, 
+					<a href="https://expressjs.com/" target="_blank" class="container-link"> Express.js</a>, 
+					<a href="https://discord.js.org/" target="_blank" class="container-link"> Discord.js</a>, 
+					<a href="https://www.prisma.io/" target="_blank" class="container-link"> Prisma</a>
+				
+				</p>
+				<p class="container_paragraph">Databases: 
+					
+					<a href="https://www.mysql.com/" target="_blank" class="container-link"> MySQL</a>
+					,
+					<a href="https://www.mongodb.com/?msockid=3aa84cd4eb9f61832d49586aeaf3602b" target="_blank" class="container-link"> MongoDB</a></p>
+				<p class="container_paragraph">
+					Other: Typescript, HTML, CSS, SASS, SCSS, JSON, Git, GitHub
+				</p>
+					<br>
+				
+
+				<p class="container_paragraph">Send me an email or a message in Discord if you wish to hire my services! The price will depend on the project requirements.</p>
+			</div>
+
+			<br>
+
+		</section>
 	</main>
 </Layout>
 
